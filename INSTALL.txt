@@ -1,0 +1,13 @@
+FURRY TRUCKER 1.0.0 BETA
+
+1. Close GTA SA / SA-MP.
+2. Copy furry-trucker.lua into the moonloader folder.
+3. Copy the furrytrucker folder into moonloader.
+4. If you want road routing, prepare road_graph.csv using tools/build_road_graph.py (see README.md).
+5. Start the game and run /ft.menu.
+6. Check /ft.version.
+
+Dependencies: MoonLoader, mimgui, SAMP.Lua (samp.events), encoding.
+Settings: moonloader/config/furrytrucker.ini
+
+The route planner is informational only. It does not steer the vehicle or change network/server data.

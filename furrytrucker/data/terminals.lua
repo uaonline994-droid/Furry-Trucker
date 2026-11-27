@@ -1,0 +1,20 @@
+-- Known truck terminals for Evolve RP. Verify these coordinates in Saint-Louis.
+return {
+    { name = "Лесопилка №1", kind = "pickup", x = -449.3700, y = -66.0100, z = 59.4200, aliases = { "лесопилка №1", "sawmill 1" } },
+    { name = "Лесопилка №2", kind = "pickup", x = -1978.8100, y = -2434.7800, z = 30.6300, aliases = { "лесопилка №2", "sawmill 2" } },
+    { name = "Строительный завод №1", kind = "pickup", x = -158.1200, y = -289.3800, z = 3.9100, aliases = { "строительный завод №1", "стройзавод №1", "construction plant 1" } },
+    { name = "Строительный завод №2", kind = "pickup", x = 617.1800, y = 1224.7900, z = 11.7200, aliases = { "строительный завод №2", "стройзавод №2", "construction plant 2" } },
+    { name = "Нефтезавод №1", kind = "both", x = 256.2000, y = 1414.5700, z = 10.7100, aliases = { "нефтезавод №1", "oil refinery 1" } },
+    { name = "Нефтезавод №2", kind = "pickup", x = -1046.8400, y = -670.7900, z = 32.3500, aliases = { "нефтезавод №2", "oil refinery 2" } },
+    { name = "Склад угля №1", kind = "pickup", x = 608.7700, y = 847.8400, z = -43.1500, aliases = { "склад угля №1", "coal storage 1" } },
+    { name = "Склад угля №2", kind = "pickup", x = -1873.0200, y = -1720.1600, z = 21.7500, aliases = { "склад угля №2", "coal storage 2" } },
+    { name = "Нефтевышка №1", kind = "pickup", x = -1908.1300, y = 1379.0500, z = 7.1800, aliases = { "нефтевышка №1", "oil rig 1" } },
+    { name = "Нефтевышка №2", kind = "pickup", x = -241.9200, y = -1720.7600, z = 3.2200, aliases = { "нефтевышка №2", "oil rig 2" } },
+    { name = "Нефтевышка №3", kind = "pickup", x = 2279.1700, y = -2395.0700, z = 13.5400, aliases = { "нефтевышка №3", "oil rig 3" } },
+    { name = "Порт Лос-Сантос", kind = "delivery", x = 2601.9100, y = -2226.5100, z = 13.3700, aliases = { "порт лс", "порт лос-сантос", "los santos port", "port ls" } },
+    { name = "Порт Сан-Фиерро", kind = "delivery", x = -1731.3300, y = 119.1100, z = 3.5500, aliases = { "порт сф", "порт сан-фьерро", "san fierro port", "port sf" } },
+    { name = "Аэропорт Сан-Фиерро", kind = "delivery", x = -1233.5900, y = 39.0100, z = 14.1400, aliases = { "аэропорт сан-фьерро", "аэропорт сф", "san fierro airport" } },
+    { name = "Аэропорт Лас-Вентурас", kind = "delivery", x = 1356.5100, y = 1709.0000, z = 10.8200, aliases = { "аэропорт лас-вентурас", "аэропорт лв", "las venturas airport" } },
+    { name = "Аэропорт Лос-Сантос", kind = "delivery", x = 2073.9600, y = -2209.1400, z = 13.5500, aliases = { "аэропорт лос-сантос", "аэропорт лс", "los santos airport" } },
+    { name = "Гараж порта Сан-Фиерро", kind = "delivery", x = -1708.0300, y = 10.6800, z = 3.5500, aliases = { "гараж порта сан-фьерро", "портовый гараж сф", "san fierro port garage" } },
+}
